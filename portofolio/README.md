@@ -12,8 +12,24 @@ Netlify membatasi request/response fungsi yang tidak di-stream ke 6 MB. Karena f
 
 1. Unggah folder proyek ke repository GitHub/GitLab. Sertakan `netlify.toml`, `netlify/`, `public/`, dan `package.json`.
 2. Di Netlify, pilih **Add new site → Import an existing project**, lalu pilih repository tersebut.
-3. `netlify.toml` sudah mengatur folder publik dan fungsi. Build command boleh dikosongkan.
+3. Pastikan **Base directory** kosong (root proyek). `netlify.toml` sudah mengatur folder publik (`public`) dan fungsi (`netlify/functions`); build command boleh dikosongkan.
 4. Deploy, buka alamat HTTPS yang diberikan Netlify, lalu login sebagai administrator menggunakan username `KY-DEV` dan password `KY DEV123`.
+
+### Deploy ulang setelah mengubah kode
+
+- **Situs terhubung ke Git:** simpan perubahan, commit, lalu push ke branch yang terhubung ke Netlify. Netlify akan membuat deploy baru. Periksa tab **Deploys** dan tunggu status deploy terbaru menjadi **Published**.
+- **Deploy melalui CLI:** dari root proyek, pasang Node.js 20+, lalu jalankan:
+
+  ```powershell
+  npm install
+  npx netlify-cli login
+  npx netlify-cli link
+  npx netlify-cli deploy --prod
+  ```
+
+  Saat `netlify link` meminta pilihan, pilih situs Netlify yang sudah ada. Jalankan perintah deploy dari root proyek, bukan dari folder `public`, agar fungsi server ikut terunggah.
+
+Jangan hanya mengunggah folder `public` lewat drag-and-drop; itu tidak menyertakan fungsi server. Gunakan Git atau Netlify CLI.
 
 Jangan masukkan kunci pemilik asli ke kode website, repository, atau chat. Jika sebelumnya mengikuti panduan R2, cabut/revoke API token R2 lama di Cloudflare; kode ini tidak lagi menggunakannya. Bila ada `MAX_UPLOAD_BYTES` lama yang lebih besar, aplikasi otomatis membatasi unggahan ke 4 MiB.
 
@@ -30,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Netlify Dev membuka website di `http://localhost:8888`.
+Netlify Dev membuka website di `http://localhost:8888`. Jangan jalankan situs ini memakai server statis seperti Live Server atau membuka `public/index.html` langsung; cara tersebut hanya menyajikan HTML dan tidak menjalankan fungsi API untuk login, upload, dan download. Setelah mengubah atau memindahkan file di `netlify/functions/`, deploy ulang situs Netlify agar fungsi terbaru aktif.
 
 ## Catatan file dan privasi
 

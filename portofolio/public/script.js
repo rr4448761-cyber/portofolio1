@@ -73,7 +73,7 @@ const translations = {
     copied: "Tersalin!",
     copyManual: "Link dipilih. Salin secara manual dengan Ctrl+C.",
     uploadDisabled: "Fitur upload belum diaktifkan oleh pemilik situs.",
-    serverUnavailable: "Server tidak dapat dijangkau.",
+    serverUnavailable: "Fungsi server tidak tersedia. Jalankan dengan Netlify Dev atau deploy situs ke Netlify.",
     serverFileRequired: "Buka situs yang sudah di-deploy untuk mengakses file dan tautan unduh.",
     invalidShare: "ID file pada tautan ini tidak dikenali.",
     fileUnavailable: "File tidak tersedia",
@@ -162,7 +162,7 @@ const translations = {
     copied: "Copied!",
     copyManual: "The link is selected. Copy it manually with Ctrl+C.",
     uploadDisabled: "Uploads have not been enabled by the site owner.",
-    serverUnavailable: "The server could not be reached.",
+    serverUnavailable: "Server functions are unavailable. Run with Netlify Dev or deploy the site to Netlify.",
     serverFileRequired: "Open the deployed site to access files and download links.",
     invalidShare: "This file ID is not valid.",
     fileUnavailable: "File unavailable",
@@ -251,7 +251,7 @@ const translations = {
     copied: "Disalin!",
     copyManual: "Pautan telah dipilih. Salin secara manual dengan Ctrl+C.",
     uploadDisabled: "Muat naik belum diaktifkan oleh pemilik laman.",
-    serverUnavailable: "Pelayan tidak dapat dicapai.",
+    serverUnavailable: "Fungsi pelayan tidak tersedia. Jalankan dengan Netlify Dev atau terbitkan laman di Netlify.",
     serverFileRequired: "Buka laman yang telah diterbitkan untuk mengakses fail dan pautan muat turun.",
     invalidShare: "ID fail pada pautan ini tidak sah.",
     fileUnavailable: "Fail tidak tersedia",
@@ -340,7 +340,7 @@ const translations = {
     copied: "コピーしました！",
     copyManual: "リンクを選択しました。Ctrl+Cでコピーしてください。",
     uploadDisabled: "サイト所有者がアップロードを有効にしていません。",
-    serverUnavailable: "サーバーに接続できません。",
+    serverUnavailable: "サーバー機能を利用できません。Netlify Devで実行するか、Netlifyにデプロイしてください。",
     serverFileRequired: "ファイルとダウンロードリンクを使うには、デプロイ済みサイトを開いてください。",
     invalidShare: "リンクのファイルIDが無効です。",
     fileUnavailable: "ファイルを利用できません",
@@ -429,7 +429,7 @@ const translations = {
     copied: "복사 완료!",
     copyManual: "링크가 선택되었습니다. Ctrl+C로 복사하세요.",
     uploadDisabled: "사이트 소유자가 업로드를 활성화하지 않았습니다.",
-    serverUnavailable: "서버에 연결할 수 없습니다.",
+    serverUnavailable: "서버 기능을 사용할 수 없습니다. Netlify Dev로 실행하거나 Netlify에 배포하세요.",
     serverFileRequired: "파일과 다운로드 링크를 이용하려면 배포된 사이트를 여세요.",
     invalidShare: "링크의 파일 ID가 올바르지 않습니다.",
     fileUnavailable: "파일을 사용할 수 없습니다",
@@ -518,7 +518,7 @@ const translations = {
     copied: "已复制！",
     copyManual: "链接已选中，请按 Ctrl+C 手动复制。",
     uploadDisabled: "网站所有者尚未启用上传功能。",
-    serverUnavailable: "无法连接服务器。",
+    serverUnavailable: "服务器功能不可用。请使用 Netlify Dev 运行，或将网站部署到 Netlify。",
     serverFileRequired: "请打开已部署的网站以访问文件和下载链接。",
     invalidShare: "链接中的文件 ID 无效。",
     fileUnavailable: "文件不可用",
@@ -607,7 +607,7 @@ const translations = {
     copied: "تم النسخ!",
     copyManual: "تم تحديد الرابط. انسخه يدويًا باستخدام Ctrl+C.",
     uploadDisabled: "لم يفعّل مالك الموقع ميزة الرفع.",
-    serverUnavailable: "تعذر الوصول إلى الخادم.",
+    serverUnavailable: "وظائف الخادم غير متاحة. شغّل الموقع باستخدام Netlify Dev أو انشره على Netlify.",
     serverFileRequired: "افتح الموقع المنشور للوصول إلى الملفات وروابط التنزيل.",
     invalidShare: "معرّف الملف في الرابط غير صالح.",
     fileUnavailable: "الملف غير متاح",
@@ -696,7 +696,7 @@ const translations = {
     copied: "¡Copiado!",
     copyManual: "El enlace está seleccionado. Cópialo manualmente con Ctrl+C.",
     uploadDisabled: "El propietario del sitio no ha activado las subidas.",
-    serverUnavailable: "No se pudo acceder al servidor.",
+    serverUnavailable: "Las funciones del servidor no están disponibles. Ejecuta Netlify Dev o publica el sitio en Netlify.",
     serverFileRequired: "Abre el sitio publicado para acceder a los archivos y enlaces de descarga.",
     invalidShare: "El ID del archivo en este enlace no es válido.",
     fileUnavailable: "Archivo no disponible",
@@ -785,7 +785,7 @@ const translations = {
     copied: "Copiado!",
     copyManual: "O link está selecionado. Copie manualmente com Ctrl+C.",
     uploadDisabled: "O proprietário do site ainda não ativou os envios.",
-    serverUnavailable: "Não foi possível acessar o servidor.",
+    serverUnavailable: "As funções do servidor não estão disponíveis. Execute com Netlify Dev ou publique o site na Netlify.",
     serverFileRequired: "Abra o site publicado para acessar arquivos e links de download.",
     invalidShare: "O ID do arquivo neste link é inválido.",
     fileUnavailable: "Arquivo indisponível",
@@ -874,7 +874,7 @@ const translations = {
     copied: "Copié !",
     copyManual: "Le lien est sélectionné. Copiez-le avec Ctrl+C.",
     uploadDisabled: "Le propriétaire du site n'a pas activé les téléversements.",
-    serverUnavailable: "Le serveur est inaccessible.",
+    serverUnavailable: "Les fonctions serveur sont indisponibles. Lancez Netlify Dev ou déployez le site sur Netlify.",
     serverFileRequired: "Ouvrez le site déployé pour accéder aux fichiers et aux liens de téléchargement.",
     invalidShare: "L'identifiant du fichier dans ce lien est invalide.",
     fileUnavailable: "Fichier indisponible",
@@ -998,7 +998,10 @@ function applyLanguage(language) {
     }
   });
   document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
-    element.placeholder = dictionary[element.dataset.i18nPlaceholder];
+    const translated = dictionary[element.dataset.i18nPlaceholder];
+    if (translated) {
+      element.placeholder = translated;
+    }
   });
   document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
     element.setAttribute("aria-label", dictionary[element.dataset.i18nAria]);
@@ -1112,7 +1115,7 @@ function errorMessageKey(code) {
 
 function isZipSignature(bytes) {
   return (
-    bytes.length === 4 &&
+    bytes.length >= 4 &&
     bytes[0] === 0x50 &&
     bytes[1] === 0x4b &&
     ((bytes[2] === 0x03 && bytes[3] === 0x04) ||
